@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Expertly crafted East African natural, cultural, wildlife, and tailored safari experiences in Kenya, Tanzania, Uganda, and Rwanda. Book your dream safari with Chakala Tours." />
+    <meta name="keywords" content="East Africa Safari, Kenya Tours, Tanzania Safari, Uganda Gorilla Trekking, Rwanda Primate Tours, Zanzibar Beach Holidays, Serengeti Migration, Maasai Mara, Luxury Safari" />
+    <title>Chakala Tours and Safaris</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              safari: {
+                50: '#fff7ed',
+                100: '#ffedd5',
+                200: '#fed7aa',
+                300: '#fdba74',
+                400: '#fb923c',
+                500: '#f97316', // Orange
+                600: '#ea580c',
+                700: '#c2410c',
+                800: '#9a3412',
+                900: '#7c2d12',
+              },
+              nature: {
+                500: '#4a7c59', // Bush green
+                600: '#3a6346',
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+            },
+            animation: {
+                'fade-in-down': 'fadeInDown 0.5s ease-out',
+                'fade-in-up': 'fadeInUp 0.5s ease-out',
+                'fade-in': 'fadeIn 0.5s ease-out',
+            },
+            keyframes: {
+                fadeInDown: {
+                    '0%': { opacity: '0', transform: 'translateY(-20px)' },
+                    '100%': { opacity: '1', transform: 'translateY(0)' },
+                },
+                fadeInUp: {
+                    '0%': { opacity: '0', transform: 'translateY(20px)' },
+                    '100%': { opacity: '1', transform: 'translateY(0)' },
+                },
+                fadeIn: {
+                    '0%': { opacity: '0' },
+                    '100%': { opacity: '1' },
+                }
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Merriweather:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Merriweather', serif;
+      }
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 8px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: #f1f1f1;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #d6d3d1;
+        border-radius: 4px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+        background: #a8a29e;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "react-markdown": "https://esm.sh/react-markdown@9.0.1"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+<script type="module" src="https://w.behold.so/widget.js" crossorigin="anonymous" async></script>
+<script>
+  // Prevent Behold widget from crashing if it tries to access undefined properties or fails to load modules
+  // Also suppress ResizeObserver loop errors which are common with third-party widgets
+  window.addEventListener('error', (e) => {
+    const isBeholdError = e.message && (e.message.includes('beholdReplaceChildren') || e.message.includes('Failed to fetch dynamically imported module'));
+    const isResizeObserverError = e.message && (e.message.includes('ResizeObserver loop completed with undelivered notifications.') || e.message.includes('ResizeObserver loop limit exceeded'));
+    
+    if (isBeholdError || isResizeObserverError) {
+      e.preventDefault();
+      if (isBeholdError) {
+        console.warn('Caught Behold widget error:', e.message);
+        // Dispatch a custom event that our component can listen to
+        window.dispatchEvent(new CustomEvent('behold-error', { detail: { error: e.message } }));
+      }
+      // Stop propagation for ResizeObserver errors to prevent them from showing in overlays
+      if (isResizeObserverError) {
+        e.stopImmediatePropagation();
+      }
+    }
+  }, true); // Use capture to catch errors in child modules
+</script>
+<script>
+  // Initialize theme to prevent FOUC
+  if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    document.documentElement.classList.add('dark');
+  } else {
+    document.documentElement.classList.remove('dark');
+  }
+</script>
+</head>
+  <body class="bg-stone-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 antialiased transition-colors duration-300">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
